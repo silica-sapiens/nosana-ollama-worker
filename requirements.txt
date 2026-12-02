@@ -1,0 +1,2 @@
+# benchmark.py uses only the Python 3.9+ standard library.
+# No third-party packages are required.
